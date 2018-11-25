@@ -6,7 +6,7 @@ Najważniejsze uwagi przy pracy z bazą:
 * Usunięcie **node** powoduje usunięcie wszystkich połączonych do obiektu **edges** .
 * Usunięcie **location **powoduje usunięcie wszystkich przypisanych do niej **location_tag**
 
-### Zmiany:
+### Zmiany w tabelach:
 Tabela floors - oprócz reprezentacji warstw/pięter budynku zawiera w sobie pole określające ścieżkę do obrazu, który reprezentuje dane piętro w aplikacji.
 
 ### Przykładowa implementacja:
