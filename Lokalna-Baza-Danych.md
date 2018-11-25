@@ -4,7 +4,7 @@ https://github.com/KNBEAN/inteligentna-mapa-szpitala/wiki/Lokalna-baza-danych
 Najważniejsze uwagi przy pracy z bazą:
 * Usunięcie piętra powoduje usunięcie wszystkich obiektów wykorzystujących numer piętra jako `foreign key`, czyli z tabeli **nodes** zostaną usunięte wszystkie obiekty, których pole `floor` jest równe usuwanemu piętru.
 * Usunięcie **node** powoduje usunięcie wszystkich połączonych do obiektu **edges** .
-* Usunięcie **location **powoduje usunięcie wszystkich przypisanych do niej **location_tag**
+* Usunięcie **location** powoduje usunięcie wszystkich przypisanych do niej **location_tag**
 
 ### Zmiany w tabelach:
 Tabela floors - oprócz reprezentacji warstw/pięter budynku zawiera w sobie pole określające ścieżkę do obrazu, który reprezentuje dane piętro w aplikacji.
