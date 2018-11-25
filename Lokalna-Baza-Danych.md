@@ -13,7 +13,8 @@ Tabela floors - oprócz reprezentacji warstw/pięter budynku zawiera w sobie pol
 WAŻNE! **Nodes** nie należące do żadnej lokacji będą przypisywane lokacji -1. Aby ten proces działał należy w bazie umieścić **location** z `ID = -1`.
 Poniższa implementacja umieszcza przykładowy zestaw danych.
 
-```  DatabaseManager.createNewDatabase();
+```  
+     DatabaseManager.createNewDatabase();
      DatabaseManager.createTables();
 
         floorDAO = new FloorDAOImp();
