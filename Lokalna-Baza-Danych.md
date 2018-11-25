@@ -28,7 +28,7 @@ Poniższa implementacja umieszcza przykładowy zestaw danych.
 
         locationDAO.insert(new Location("1"));
         locationDAO.insert(new Location("2"));
-        locationDAO.insert(new Location(-1, "none", null)); //!!!
+        locationDAO.insert(new Location(-1, "none", null)); //For nodes without location_id
 
         location_tagDAO.insert(new Location_Tag("tag1", location1.getId()));
         location_tagDAO.insert(new Location_Tag("tag2", location1.getId()));
