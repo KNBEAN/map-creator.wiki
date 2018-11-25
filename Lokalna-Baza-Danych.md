@@ -1,5 +1,5 @@
 ### Zależności pomiędzy tabelami oraz główny opis zawartości tabel: 
-https://github.com/KNBEAN/inteligentna-mapa-szpitala/wiki/Lokalna-baza-danych
+Schemat bazy : https://github.com/KNBEAN/inteligentna-mapa-szpitala/wiki/Lokalna-baza-danych
 
 Najważniejsze uwagi przy pracy z bazą:
 * Usunięcie piętra powoduje usunięcie wszystkich obiektów wykorzystujących numer piętra jako `foreign key`, czyli z tabeli **nodes** zostaną usunięte wszystkie obiekty, których pole `floor` jest równe usuwanemu piętru.
